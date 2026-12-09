@@ -2320,20 +2320,20 @@
     "wbtc_jpy": 9500000.0
   },
   "09:20": {
-    "btc_jpy": 7595371.0,
-    "eth_jpy": 231509.0,
-    "etc_jpy": 850.0,
-    "lsk_jpy": 16.3,
-    "xrp_jpy": 126.5,
-    "xem_jpy": 0.047,
-    "bch_jpy": 31042.0,
-    "mona_jpy": 6.45,
-    "iost_jpy": 0.081,
-    "fnct_jpy": 0.048,
+    "btc_jpy": 7620019.0,
+    "eth_jpy": 230663.0,
+    "etc_jpy": 775.0,
+    "lsk_jpy": 17.5,
+    "xrp_jpy": 126.949,
+    "xem_jpy": 0.0471,
+    "bch_jpy": 30517.0,
+    "mona_jpy": 6.5,
+    "iost_jpy": 0.0795,
+    "fnct_jpy": 0.047,
     "chz_jpy": 1.21,
-    "avax_jpy": 919.97,
-    "shib_jpy": 0.000526,
-    "wbtc_jpy": 8200000.0
+    "avax_jpy": 911.43,
+    "shib_jpy": 0.00053,
+    "wbtc_jpy": 9500000.0
   },
   "09:25": {
     "btc_jpy": 7567376.0,
