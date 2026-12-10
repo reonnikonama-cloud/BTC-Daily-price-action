@@ -7526,5 +7526,20 @@
     "avax_jpy": 919.99,
     "shib_jpy": 0.000521,
     "wbtc_jpy": 8199999.0
+  },
+  "00:31": {
+    "btc_jpy": 7685000.0,
+    "eth_jpy": 235001.0,
+    "etc_jpy": 760.0,
+    "xrp_jpy": 129.0,
+    "xem_jpy": 0.0482,
+    "bch_jpy": 29500.0,
+    "mona_jpy": 5.73,
+    "iost_jpy": 0.08,
+    "fnct_jpy": 0.044,
+    "chz_jpy": 1.11,
+    "avax_jpy": 918.34,
+    "shib_jpy": 0.000536,
+    "wbtc_jpy": 13500000.0
   }
 }
