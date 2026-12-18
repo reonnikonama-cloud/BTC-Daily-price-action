@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "open_prices": {
-    "btc_jpy": 7432138.0,
-    "eth_jpy": 238999.0,
-    "etc_jpy": 710.98,
-    "xrp_jpy": 124.709,
-    "xem_jpy": 0.0472,
-    "bch_jpy": 29809.0,
+    "btc_jpy": 7249151.0,
+    "eth_jpy": 237115.0,
+    "etc_jpy": 733.16,
+    "xrp_jpy": 123.5,
+    "xem_jpy": 0.0474,
+    "bch_jpy": 28095.0,
     "mona_jpy": 5.76,
-    "iost_jpy": 0.0858,
+    "iost_jpy": 0.084,
     "fnct_jpy": 0.039,
     "chz_jpy": 1.1,
-    "avax_jpy": 973.68,
-    "shib_jpy": 0.00052,
+    "avax_jpy": 949.47,
+    "shib_jpy": 0.000504,
     "wbtc_jpy": 9800000.0
   }
 }
